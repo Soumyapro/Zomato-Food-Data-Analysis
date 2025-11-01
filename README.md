@@ -122,19 +122,3 @@ The notebook performs the following analyses:
 3. **Exploratory Analysis**: Various statistics and visualizations are generated
 4. **Visualization**: Multiple charts and plots help understand patterns in the data
 
-## 🤝 Contributing
-
-Feel free to fork this project and submit pull requests for any improvements or additional analyses.
-
-## 📄 License
-
-This project is open source and available for educational purposes.
-
-## 👤 Author
-
-Created as part of a food data analysis project.
-
----
-
-**Note**: This analysis is for educational and demonstration purposes. Make sure to have the dataset file (`Zomato-data-.csv`) in the same directory as the notebook for the code to run successfully.
-
